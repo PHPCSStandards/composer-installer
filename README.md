@@ -1,5 +1,7 @@
 # PHP_CodeSniffer Standards Composer Installer Plugin
 
+<div aria-hidden="true">
+
 ![Last Commit][last-updated-shield]
 ![Awesome][awesome-shield]
 [![License][license-shield]](LICENSE.md)
@@ -9,6 +11,8 @@
 [![Packagist][packagist-shield]][packagist]
 
 [![Contributor Covenant][code-of-conduct-shield]][code-of-conduct]
+
+</div>
 
 This composer installer plugin makes installation of [PHP_CodeSniffer][codesniffer] coding standards (rulesets) straight-forward.
 
