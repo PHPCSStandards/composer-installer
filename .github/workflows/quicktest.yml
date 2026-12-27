@@ -29,7 +29,8 @@ jobs:
     permissions:
       contents: read # To clone the repo.
 
-    runs-on: "${{ matrix.os }}"
+    # A hanging test would otherwise only be stopped by the default timeout of 6 hours.
+    timeout-minutes: 60
 
     strategy:
       matrix:
@@ -57,6 +58,7 @@ jobs:
             os: 'windows-latest'
 
     name: "Quick test"
+    runs-on: "${{ matrix.os }}"
 
     steps:
       - name: Checkout code
